@@ -1,13 +1,13 @@
 # Hi there, I'm Om Girkar 
 
-**Developer | Innovator **
+**Developer | Innovator**
 
 I am an 19-year-old developer based in Mumbai, specializing in building intelligent digital ecosystems. My work bridges the gap between software and the physical world, focusing on AI-integrated systems, scalable backend architecture, and autonomous IoT robotics. 
 
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 I build systems that solve real-world problems. Here are a few of my core projects:
 
@@ -25,7 +25,7 @@ An intelligent blind stick utilizing ultrasonic sensors and haptic feedback to e
 
 ---
 
-### 💻 Technical Skills
+### Technical Skills
 
 **Languages & Frameworks:** `Python` `FastAPI` `HTML/CSS/JS` `C++` `Dart/Flutter` 
 
